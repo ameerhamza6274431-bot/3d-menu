@@ -1,0 +1,85 @@
+{
+  "restaurant": "Meeru Cafe",
+  "items": [
+    {
+      "name": "Paty Burger (Video)",
+      "type": "video",
+      "src": "burger.mp4"
+    },
+    {
+      "name": "Cheeseburger",
+      "type": "3d",
+      "src": "Cheeseburger.glb"
+    },
+    {
+      "name": "Exploding Cheeseburger",
+      "type": "3d",
+      "src": "Exploding cheeseburger.glb"
+    },
+    {
+      "name": "Hamburger and Soda",
+      "type": "3d",
+      "src": "Hamburger and Soda.glb"
+    },
+    {
+      "name": "Pizza Slice",
+      "type": "3d",
+      "src": "Slice of Pizza.glb"
+    },
+    {
+      "name": "Cup of Coffee",
+      "type": "3d",
+      "src": "Cup of Coffee.glb"
+    },
+    {
+      "name": "Cupcake",
+      "type": "3d",
+      "src": "Cupcake.glb"
+    },
+    {
+      "name": "Drink in Coconut",
+      "type": "3d",
+      "src": "Drink in Coconut.glb"
+    },
+    {
+      "name": "Ice Cream Cone",
+      "type": "3d",
+      "src": "Ice Cream Cone.glb"
+    },
+    {
+      "name": "Birthday Cake",
+      "type": "3d",
+      "src": "Slice of Birthday Cake.glb"
+    },
+    {
+      "name": "Slice of Cake",
+      "type": "3d",
+      "src": "Slice of Cake.glb"
+    },
+    {
+      "name": "Layered Cake",
+      "type": "3d",
+      "src": "Slice of Layered Cake.glb"
+    },
+    {
+      "name": "Soda Can",
+      "type": "3d",
+      "src": "soda.glb"
+    },
+    {
+      "name": "Pizza (Video)",
+      "type": "video",
+      "src": "pizza.mp4"
+    },
+    {
+      "name": "Cold Drink (Video)",
+      "type": "video",
+      "src": "drink.mp4"
+    },
+    {
+      "name": "Naguts (Video)",
+      "type": "video",
+      "src": "naguts.mp4"
+    }
+  ]
+}

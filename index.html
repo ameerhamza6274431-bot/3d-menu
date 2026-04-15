@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>3D AR Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="header">Meeru Cafe</header>
+
+<div id="menu"></div>
+
+<!-- VIEWER -->
+<div id="viewer" class="hidden">
+    <button class="back" onclick="goBack()">Back</button>
+    <button id="switch-btn" class="ar" style="right: 15px;" onclick="switchCamera()">🔄</button>
+    
+    <div class="capture-container">
+        <div id="snap-btn"></div>
+        <p class="hint">Tap for Photo, Hold for Video</p>
+    </div>
+
+    <canvas id="canvas"></canvas>
+</div>
+
+<video id="camera" autoplay playsinline class="hidden"></video>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.126/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.126/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.126/examples/js/loaders/GLTFLoader.js"></script>
+
+<script src="app.js"></script>
+</body>
+</html>

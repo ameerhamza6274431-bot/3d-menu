@@ -1,0 +1,184 @@
+
+:root {
+  --primary-color: #ffffff;
+  --accent-color: #ffcc00; /* Gold/Yellow accent for food */
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --glass-border: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+  color: white;
+  min-height: 100vh;
+}
+
+header {
+  background: transparent;
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+#menu {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.item {
+  background: var(--glass-bg);
+  backdrop-filter: blur(15px);
+  border: 1px solid var(--glass-border);
+  margin: 0;
+  padding: 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.25);
+  border-color: var(--accent-color);
+}
+
+.item::after {
+  content: '→';
+  color: var(--accent-color);
+  font-size: 20px;
+}
+#canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 6;
+    pointer-events: auto;
+}
+
+/* Premium Buttons Layout */
+.controls-container {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+  z-index: 110;
+}
+
+.btn-circle {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.btn-circle:active {
+  transform: scale(0.9);
+}
+
+.hidden { display: none; }
+
+video#camera {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 0;
+}
+
+
+
+
+
+#viewer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent; 
+  z-index: 5;
+  /* Is se clicks peeche camera tak ja sakenge agar zarurat ho */
+  pointer-events: none; 
+}
+/* Snapchat Style Button Layout */
+.capture-container {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 20;
+    pointer-events: auto; /* Taake click kaam kare */
+}
+
+#snap-btn {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.3);
+    border: 6px solid #ffffff;
+    border-radius: 50%;
+    margin: 0 auto;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+#snap-btn:active {
+    transform: scale(1.1);
+    background: rgba(255, 0, 0, 0.5); /* Recording pe red shade */
+}
+
+/* Buttons aur Canvas ko click-able banayein */
+.back, .ar, #canvas {
+  pointer-events: auto;
+}
+
+#canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 6;
+    pointer-events: auto;
+}
+
+.back, .ar {
+  position: absolute;
+  top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  z-index: 10;
+}
+
+.back { left: 10px; }
+.ar { right: 10px; }
+
+
